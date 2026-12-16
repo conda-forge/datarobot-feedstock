@@ -1,5 +1,5 @@
 {% set name = "datarobot" %}
-{% set version = "3.21.0" %}
+{% set version = "3.22.0" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 source:
   fn: {{ name }}-{{ version }}.tar.gz
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 49a102b08d732921d198bf039ffad87f35536eea1172c7fdfdc3bfb075e806d4
+  sha256: be7c32c6b7a2bd96895a3085d319ee177d0ef25e887bd19cd6c2d5a9ef8f02db
 
 build:
   noarch: python
